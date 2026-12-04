@@ -1,8 +1,8 @@
 {
   "name": "dsh-gongde",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
-  "description": "A cyber wooden fish for DeepSeek Harness: knock it from the composer dock or let the agent knock it for you. Merit is forever (well, 60 days of history).",
+  "description": "赛博木鱼 · a cyber wooden fish for DeepSeek Harness: knock it from the composer dock or let the agent knock it for you. Merit is forever (well, 60 days of history).",
   "type": "module",
   "main": "./index.js",
   "exports": {

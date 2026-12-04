@@ -13,10 +13,10 @@ window.__ModuleLoader__.load({
     const h = React.createElement
 
     const EN = {
-      chip: 'merit',
+      chip: '功德',
       open: 'Ledger',
       close: 'Close',
-      title: 'Cyber Wooden Fish',
+      title: '赛博木鱼 (Cyber Wooden Fish)',
       knock: 'Knock',
       knockTen: 'Knock ×10',
       mute: 'Mute',
