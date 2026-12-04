@@ -1,0 +1,7 @@
+# The host half of dsh-gongde: the merit ledger, the `gongde_knock` tool and
+# the `/gongde` command. The client half is declared by `dsh.client` in
+# package.json and rendered in `conversation.composer.dock`.
+
+- insert:
+    - id: gongde
+      name: dsh-gongde

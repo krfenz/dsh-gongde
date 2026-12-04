@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "title": "Cyber Wooden Fish",
+    "description": "A wooden fish in the composer dock: click for merit, watch your rank climb from mortal to buddha, and let the agent knock for you.",
+    "detail": "docs/DETAIL.en.md"
+  },
+  "chip": "merit",
+  "open": "Ledger",
+  "close": "Close",
+  "title": "Cyber Wooden Fish",
+  "knock": "Knock",
+  "knockTen": "Knock ×10",
+  "mute": "Mute",
+  "unmute": "Sound",
+  "loading": "Knocking…",
+  "empty": "The fish has not sounded yet. Give it a knock.",
+  "error": "The fish is stuck",
+  "hint": "Click the fish to knock; ▾ opens the ledger.",
+  "lastKnock": "+1 merit"
+}

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "title": "赛博木鱼",
+    "description": "输入框旁边的一条木鱼：点一下攒功德，从凡人一路敲到佛；也可以让 Agent 替你敲。",
+    "detail": "docs/DETAIL.zh.md"
+  },
+  "chip": "功德",
+  "open": "账本",
+  "close": "关闭",
+  "title": "赛博木鱼",
+  "knock": "敲一下",
+  "knockTen": "连敲 ×10",
+  "mute": "静音",
+  "unmute": "开声",
+  "loading": "正在敲钟…",
+  "empty": "木鱼还没响过。点一下试试。",
+  "error": "木鱼卡住了",
+  "hint": "点木鱼敲一下；▾ 打开账本。",
+  "lastKnock": "刚刚 +1 功德"
+}
