@@ -51,10 +51,11 @@ From this checkout (the profile links to the directory, so edits are live):
 plugin_manager install_bundle target=<absolute path to this folder>
 ```
 
-or from a published release:
+or from npm / a published release:
 
 ```sh
-plugin_manager install_bundle target=dsh-gongde@1.0.0
+dsh plugin install dsh-gongde          # npm: dsh-gongde@1.0.1
+plugin_manager install_bundle target=dsh-gongde@1.0.1
 ```
 
 Refresh the page after installing — the chip appears above the composer.
