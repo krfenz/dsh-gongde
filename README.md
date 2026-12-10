@@ -54,7 +54,7 @@ plugin_manager install_bundle target=<absolute path to this folder>
 or from npm / a published release:
 
 ```sh
-dsh plugin install dsh-gongde          # npm: dsh-gongde@1.0.1
+dsh plugin --profile <profile> add dsh-gongde@1.0.1
 plugin_manager install_bundle target=dsh-gongde@1.0.1
 ```
 
