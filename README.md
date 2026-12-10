@@ -87,3 +87,5 @@ mode, and a missing tools service.
 ## License
 
 MIT.
+
+更多插件 / More by krfenz: <https://krfenz.github.io/dsh-plugin-showcase/>
