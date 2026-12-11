@@ -1,6 +1,6 @@
 # dsh-gongde · 赛博木鱼
 
-<p align="center"><img src="docs/hero.gif" alt="赛博木鱼：点一下，功德 +1" width="760"></p>
+![赛博木鱼演示：点一下，功德 +1，香绕不打扰输入](docs/hero.gif)
 
 A wooden fish for DeepSeek Harness. It sits in the composer dock, next to the
 send button: click it, hear a `tok`, collect merit. Run out of virtue? Knock
